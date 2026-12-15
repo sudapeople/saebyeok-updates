@@ -1,0 +1,16 @@
+# 새벽야생 업데이트 기록
+
+마인크래프트 반야생 서버 **새벽야생**의 업데이트와 바뀐 점을 날짜순으로 남기는 저장소입니다. 새 기록이 맨 위에 옵니다.
+
+## 기록
+
+| 날짜 | 내용 |
+|---|---|
+| 2026-12-15 | [오늘의 미션 접속 안내 창](notices/2026-12-15-today-mission-dialog.md) |
+
+## 다른 곳에서 보기
+
+- [수다위키 새벽야생](https://sudawiki.com/dawn) : 서버 안내 전체
+- [수다위키 새벽야생 공지 모음](https://sudawiki.com/doku.php?id=%EB%A7%88%EC%9D%B8%ED%81%AC%EB%9E%98%ED%94%84%ED%8A%B8:%EC%84%9C%EB%B2%84:%EC%83%88%EB%B2%BD%EC%95%BC%EC%83%9D-%EA%B3%B5%EC%A7%80)
+- [게임보이 새벽야생 게시판](https://gameboy.kr/board/minecraft-dawn-server/)
+- [공식 디스코드](https://discord.gameboy.kr) : 공지와 서버 안내
