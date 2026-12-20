@@ -6,6 +6,7 @@
 
 | 날짜 | 내용 |
 |---|---|
+| 2026-12-21 | [화면 왼쪽 위 정보 카드](notices/2026-12-21-profile-card-hud.md) |
 | 2026-12-21 | [엘리트몹 전리품과 탈것 안장 변경](notices/2026-12-21-elitemobs-loot-mount-saddle.md) |
 | 2026-12-18 | [서버 플러그인 업데이트](notices/2026-12-18-plugin-update.md) |
 | 2026-12-15 | [오늘의 미션 접속 안내 창](notices/2026-12-15-today-mission-dialog.md) |
