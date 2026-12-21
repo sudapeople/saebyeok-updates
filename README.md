@@ -6,6 +6,7 @@
 
 | 날짜 | 내용 |
 |---|---|
+| 2026-12-21 | [머리 위 후광 끄기](notices/2026-12-21-halo-toggle.md) |
 | 2026-12-21 | [시설 추가와 쓰레기통, 기록 그림](notices/2026-12-21-facilities-trash-record-paintings.md) |
 | 2026-12-21 | [눌러서 여는 시설 네 가지](notices/2026-12-21-click-facilities.md) |
 | 2026-12-21 | [화면 왼쪽 위 정보 카드 새 모양](notices/2026-12-21-profile-card-redesign.md) |
