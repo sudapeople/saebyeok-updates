@@ -6,6 +6,7 @@
 
 | 날짜 | 내용 |
 |---|---|
+| 2026-12-23 | [낚시 장비 제작법 공개](notices/2026-12-23-fishing-gear-recipes.md) |
 | 2026-12-23 | [물고기 이름 한글화](notices/2026-12-23-korean-fish-names.md) |
 | 2026-12-23 | [런처 좌표 표시 기본 꺼짐](notices/2026-12-23-launcher-coordinates-off.md) |
 | 2026-12-22 | [런처 기본 렌더 거리 변경](notices/2026-12-22-launcher-render-distance.md) |
