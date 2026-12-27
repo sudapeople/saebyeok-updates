@@ -6,6 +6,7 @@
 
 | 날짜 | 내용 |
 |---|---|
+| 2026-12-27 | [랜덤 텔레포트 낙하 문제 수정](notices/2026-12-27-random-teleport-fall-fix.md) |
 | 2026-12-26 | [새벽 돌림판 공개](notices/2026-12-26-dawn-wheel.md) |
 | 2026-12-23 | [낚시 문구 한글화](notices/2026-12-23-korean-fishing-messages.md) |
 | 2026-12-23 | [낚시 장비 제작법 공개](notices/2026-12-23-fishing-gear-recipes.md) |
