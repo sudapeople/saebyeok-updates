@@ -6,6 +6,7 @@
 
 | 날짜 | 내용 |
 |---|---|
+| 2026-12-29 | [런처 키 설정 정리](notices/2026-12-29-launcher-key-settings.md) |
 | 2026-12-29 | [음성채팅 속삭이기와 외치기 추가](notices/2026-12-29-voice-whisper-shout.md) |
 | 2026-12-27 | [랜덤 텔레포트 낙하 문제 수정](notices/2026-12-27-random-teleport-fall-fix.md) |
 | 2026-12-26 | [새벽 돌림판 공개](notices/2026-12-26-dawn-wheel.md) |
