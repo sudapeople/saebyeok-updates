@@ -6,6 +6,7 @@
 
 | 날짜 | 내용 |
 |---|---|
+| 2026-12-31 | [오늘의 미션 종류 추가](notices/2026-12-31-today-mission-new-kinds.md) |
 | 2026-12-31 | [오늘의 미션 채굴 목표 상향](notices/2026-12-31-today-mission-ore-goals.md) |
 | 2026-12-29 | [채팅 말풍선과 아이템 보여 주기, 앉기 추가](notices/2026-12-29-chat-bubble-item-share-sit.md) |
 | 2026-12-29 | [런처 키 설정 정리](notices/2026-12-29-launcher-key-settings.md) |
