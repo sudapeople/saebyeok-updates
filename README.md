@@ -6,6 +6,7 @@
 
 | 날짜 | 내용 |
 |---|---|
+| 2027-01-01 | [명령어 기본 이름 변경](notices/2027-01-01-command-default-names.md) |
 | 2026-12-31 | [새해 카운트다운](notices/2026-12-31-new-year-countdown.md) |
 | 2026-12-31 | [오늘의 미션 사냥 목표 상향](notices/2026-12-31-today-mission-hunt-goals.md) |
 | 2026-12-31 | [오늘의 미션 종류 추가](notices/2026-12-31-today-mission-new-kinds.md) |
