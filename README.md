@@ -6,6 +6,7 @@
 
 | 날짜 | 내용 |
 |---|---|
+| 2027-01-02 | [요리 시스템 추가](notices/2027-01-02-cooking-system.md) |
 | 2027-01-02 | [노트블록 변경](notices/2027-01-02-note-block-changes.md) |
 | 2027-01-02 | [엘리트몹 문구 한글화](notices/2027-01-02-korean-elitemobs-text.md) |
 | 2027-01-02 | [게임 안내 문구 한글화](notices/2027-01-02-korean-game-text.md) |
