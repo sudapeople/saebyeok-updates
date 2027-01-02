@@ -6,6 +6,7 @@
 
 | 날짜 | 내용 |
 |---|---|
+| 2027-01-02 | [노트블록 변경](notices/2027-01-02-note-block-changes.md) |
 | 2027-01-02 | [엘리트몹 문구 한글화](notices/2027-01-02-korean-elitemobs-text.md) |
 | 2027-01-02 | [게임 안내 문구 한글화](notices/2027-01-02-korean-game-text.md) |
 | 2027-01-01 | [명령어 기본 이름 변경](notices/2027-01-01-command-default-names.md) |
