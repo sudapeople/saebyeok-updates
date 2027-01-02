@@ -6,6 +6,7 @@
 
 | 날짜 | 내용 |
 |---|---|
+| 2027-01-02 | [메뉴에 요리책과 농사 안내 추가](notices/2027-01-02-menu-cookbook-farm.md) |
 | 2027-01-02 | [농사와 새 요리 68가지 추가](notices/2027-01-02-farming.md) |
 | 2027-01-02 | [요리 시스템 추가](notices/2027-01-02-cooking-system.md) |
 | 2027-01-02 | [노트블록 변경](notices/2027-01-02-note-block-changes.md) |
